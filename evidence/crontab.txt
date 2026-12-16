@@ -1,0 +1,4 @@
+*/5 * * * * /home/ubuntu/linux-fundamentals-project-70180540/linux-fundamentals-project-70180540/scripts/healthcheck.sh >> /home/ubuntu/cron_health.log 2>&1
+0 2 * * * /home/ubuntu/linux-fundamentals-project-70180540/linux-fundamentals-project-70180540/scripts/backup.sh >> /home/ubuntu/cron_backup.log 2>&1
+*/5 * * * * /home/ubuntu/linux-fundamentals-project-70180540/linux-fundamentals-project-70180540/scripts/healthcheck.sh >> /home/ubuntu/cron_health.log 2>&1
+0 2 * * * /home/ubuntu/linux-fundamentals-project-70180540/linux-fundamentals-project-70180540/scripts/backup.sh >> /home/ubuntu/cron_backup.log 2>&1
