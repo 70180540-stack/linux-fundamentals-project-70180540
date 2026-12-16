@@ -1,32 +1,28 @@
-#!/bin/bash
-# Builds the Docker image, replaces the old container, and verifies health.
+#!/usr/bin/env bash
+set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
-IMAGE_NAME="${1:-mysite:1.0}"
-CONTAINER_NAME="portfolio-web"
+APP_NAME="robotics-portfolio"
+IMAGE_NAME="robotics-portfolio:latest"
+PORT="80"
 
-if [ ! -f "$PROJECT_DIR/Dockerfile" ] || [ ! -d "$PROJECT_DIR/site" ]; then
-  echo "Error: Dockerfile or site/ directory missing in $PROJECT_DIR" >&2
-  exit 1
+echo "[1/4] Fixing file and directory permissions in site/..."
+find site -type d -exec chmod 755 {} +
+find site -type f -exec chmod 644 {} +
+
+echo "[2/4] Building Docker image ($IMAGE_NAME)..."
+docker build -t "$IMAGE_NAME" .
+
+echo "[3/4] Replacing running container ($APP_NAME)..."
+if [ "$(docker ps -aq -f name=^/${APP_NAME}$)" ]; then
+  docker rm -f "$APP_NAME"
 fi
 
-cd "$PROJECT_DIR" || exit 1
+docker run -d \
+  --name "$APP_NAME" \
+  --restart unless-stopped \
+  -p "${PORT}:80" \
+  "$IMAGE_NAME"
 
-echo "Building Docker image $IMAGE_NAME..."
-if ! docker build -t "$IMAGE_NAME" .; then
-  echo "Error: Docker build failed." >&2
-  exit 2
-fi
-
-docker rm -f "$CONTAINER_NAME" >/dev/null 2>&1 || true
-
-echo "Starting container $CONTAINER_NAME..."
-if ! docker run -d --name "$CONTAINER_NAME" --restart unless-stopped -p 80:80 "$IMAGE_NAME"; then
-  echo "Error: Failed to start container $CONTAINER_NAME." >&2
-  exit 3
-fi
-
+echo "[4/4] Verifying deployment..."
 sleep 2
-"$SCRIPT_DIR/healthcheck.sh" "http://localhost/health.txt"
-exit $?
+curl -fsS "http://localhost:${PORT}/health.txt" && echo " -> Deployment healthy!"

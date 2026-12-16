@@ -1,79 +1,279 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Waseem | Humanoid Robotics & AI Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Waseem | Robotics & AI Engineer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <img src="images/robot-logo.svg" alt="Robot Emblem" width="38" height="38">
-      <span>Muhammad Waseem</span>
-    </div>
-    <nav>
-      <a href="index.html" class="active">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <span class="status-dot"></span>
+      M. WASEEM // ROBOTICS
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
 
   <main class="container">
     <section class="hero">
       <div class="avatar-ring">
-        <img src="images/profile.jpg" onerror="this.onerror=null;this.src='images/robot-logo.svg';" alt="Muhammad Waseem">
+        <div class="avatar-inner">
+          <img src="images/profile.jpeg" alt="Muhammad Waseem" onerror="this.style.display='none'; this.parentElement.textContent='MW';" />
+        </div>
       </div>
-      <h1>Muhammad Waseem</h1>
-      <p class="subtitle">BS Robotics &amp; Artificial Intelligence | Humanoid Robot Systems &amp; Autonomous AI</p>
-      <p>
-        Robotics &amp; AI undergraduate at The University of Lahore, actively engineering
-        <strong>Humanoid Robot</strong> architectures, autonomous navigation, and multi-agent simulation.
-        Focused on bridging computer vision, deep learning, and embodied robotics.
+      <h1>MUHAMMAD WASEEM</h1>
+      <div class="subtitle-pill">
+        BS Robotics &amp; Artificial Intelligence | Humanoid Robot Systems &amp; Autonomous AI
+      </div>
+      <p class="hero-bio">
+        Robotics &amp; AI undergraduate at The University of Lahore, engineering humanoid robot architectures,
+        autonomous navigation pipelines, and multi-agent simulation systems. Focused on bridging computer vision,
+        deep learning, and embodied robotics.
       </p>
-      <br>
-      <a href="projects.html" class="btn">Explore My Projects</a>
-      <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      <div class="hero-actions">
+        <a href="projects.html" class="btn btn-primary">Explore My Projects</a>
+        <a href="#live-demo" class="btn btn-outline">Launch LiDAR Demo</a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
     </section>
 
-    <section class="card">
-      <h2>Core Technical Skills</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Domain</th>
-            <th>Tools &amp; Technologies</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Robotics &amp; Simulation</td>
-            <td>Humanoid Robotics, ROS 2, Gazebo, RViz, Swarm Robotics, Sensor Integration</td>
-          </tr>
-          <tr>
-            <td>Programming</td>
-            <td>Python, C++, Bash Shell Scripting, Object-Oriented Programming (OOP)</td>
-          </tr>
-          <tr>
-            <td>AI &amp; Computer Vision</td>
-            <td>Deep Learning, Model Training &amp; Optimization, Computer Vision, Generative AI</td>
-          </tr>
-          <tr>
-            <td>Linux, Cloud &amp; DevOps</td>
-            <td>Ubuntu Linux, Docker, Git &amp; GitHub, AWS EC2, Nginx, Server Hardening</td>
-          </tr>
-          <tr>
-            <td>CAD &amp; Signal Processing</td>
-            <td>SolidWorks (3D Design &amp; Extrusion), Digital Signal Processing, FIR Filters</td>
-          </tr>
-        </tbody>
-      </table>
+    <section id="live-demo" class="sim-wrapper">
+      <div class="sim-toolbar">
+        <div>
+          <div class="eyebrow">// Interactive Telemetry Sandbox</div>
+          <h2 style="font-size:1.3rem;">2D LiDAR Raycast &amp; Autonomous Waypoint Planner</h2>
+        </div>
+        <div class="telemetry-badges">
+          <span class="t-badge" id="poseReadout">POSE: (0, 0)</span>
+          <span class="t-badge" id="lidarReadout">RAYS: 36 ACTIVE</span>
+          <button class="btn btn-outline" id="resetSimBtn" style="padding:0.35rem 0.85rem;font-size:0.8rem;">
+            Reset Obstacles
+          </button>
+        </div>
+      </div>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:0.85rem;">
+        Click anywhere inside the arena below to set a navigation waypoint. The autonomous rover computes obstacle-avoiding trajectories using real-time 360° LiDAR raycasting.
+      </p>
+      <canvas id="simCanvas"></canvas>
+    </section>
+
+    <section>
+      <div class="section-header">
+        <div class="eyebrow">// Core Engineering Pillars</div>
+        <h2>Next-Generation Embodied Systems</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-code">SYS_01 // KINEMATICS</div>
+          <h3>Intelligent Machine Architectures</h3>
+          <p>
+            Designing full-stack robotic control loops that fuse embedded microcontrollers with high-level neural inference.
+          </p>
+          <div class="tag-row">
+            <span class="tag">ROS 2</span>
+            <span class="tag">C++</span>
+            <span class="tag">Kinematics</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-code">SYS_02 // PERCEPTION</div>
+          <h3>Multi-Modal Robotic Sensing</h3>
+          <p>
+            Integrating RGB-D vision, IMU odometry, LiDAR distance mapping, and environmental telemetry for spatial awareness.
+          </p>
+          <div class="tag-row">
+            <span class="tag">OpenCV</span>
+            <span class="tag">SLAM</span>
+            <span class="tag">Sensor Fusion</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-code">SYS_03 // AUTONOMY</div>
+          <h3>Sense–Plan–Act Pipelines</h3>
+          <p>
+            Real-time perception, deterministic state estimation, and closed-loop actuator execution in dynamic environments.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Control Theory</span>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 Muhammad Waseem | BS Robotics &amp; AI — The University of Lahore
+    &copy; 2026 Muhammad Waseem &bull; Deployed on hardened Linux infrastructure (Docker + Nginx)
   </footer>
+
+  <script>
+    const canvas = document.getElementById('simCanvas');
+    const ctx = canvas.getContext('2d');
+    const poseReadout = document.getElementById('poseReadout');
+
+    function resizeCanvas() {
+      canvas.width = canvas.clientWidth;
+      canvas.height = canvas.clientHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    let robot = { x: 140, y: 175, angle: 0, speed: 2.3 };
+    let target = { x: canvas.width - 160, y: 175 };
+    let obstacles = [];
+
+    function spawnObstacles() {
+      obstacles = [
+        { x: canvas.width * 0.35, y: canvas.height * 0.32, r: 28 },
+        { x: canvas.width * 0.55, y: canvas.height * 0.68, r: 34 },
+        { x: canvas.width * 0.72, y: canvas.height * 0.35, r: 25 }
+      ];
+    }
+    spawnObstacles();
+
+    document.getElementById('resetSimBtn').addEventListener('click', () => {
+      robot.x = 120;
+      robot.y = canvas.height / 2;
+      spawnObstacles();
+    });
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      target.x = e.clientX - rect.left;
+      target.y = e.clientY - rect.top;
+    });
+
+    function castRay(x, y, angle, maxDist) {
+      for (let d = 0; d < maxDist; d += 4) {
+        const rx = x + Math.cos(angle) * d;
+        const ry = y + Math.sin(angle) * d;
+        if (rx <= 0 || rx >= canvas.width || ry <= 0 || ry >= canvas.height) return d;
+        for (const obs of obstacles) {
+          if (Math.hypot(rx - obs.x, ry - obs.y) <= obs.r) return d;
+        }
+      }
+      return maxDist;
+    }
+
+    function update() {
+      const dx = target.x - robot.x;
+      const dy = target.y - robot.y;
+      const distToTarget = Math.hypot(dx, dy);
+      let desiredAngle = Math.atan2(dy, dx);
+
+      for (const obs of obstacles) {
+        const odx = robot.x - obs.x;
+        const ody = robot.y - obs.y;
+        const odist = Math.hypot(odx, ody);
+        if (odist < obs.r + 55) {
+          const repel = Math.atan2(ody, odx);
+          desiredAngle += Math.sin(repel - desiredAngle) * 0.85;
+        }
+      }
+
+      if (distToTarget > 8) {
+        robot.angle = desiredAngle;
+        robot.x += Math.cos(robot.angle) * robot.speed;
+        robot.y += Math.sin(robot.angle) * robot.speed;
+      }
+
+      poseReadout.textContent = `POSE: (${robot.x.toFixed(0)}, ${robot.y.toFixed(0)}) | GOAL: ${distToTarget.toFixed(0)}px`;
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.strokeStyle = 'rgba(6, 182, 212, 0.08)';
+      ctx.lineWidth = 1;
+      for (let x = 0; x < canvas.width; x += 40) {
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height); ctx.stroke();
+      }
+      for (let y = 0; y < canvas.height; y += 40) {
+        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(canvas.width, y); ctx.stroke();
+      }
+
+      const rayCount = 36;
+      for (let i = 0; i < rayCount; i++) {
+        const rayAngle = robot.angle + (i * Math.PI * 2) / rayCount;
+        const hitDist = castRay(robot.x, robot.y, rayAngle, 155);
+        const hx = robot.x + Math.cos(rayAngle) * hitDist;
+        const hy = robot.y + Math.sin(rayAngle) * hitDist;
+
+        ctx.strokeStyle = hitDist < 150 ? 'rgba(16, 185, 129, 0.55)' : 'rgba(6, 182, 212, 0.16)';
+        ctx.beginPath();
+        ctx.moveTo(robot.x, robot.y);
+        ctx.lineTo(hx, hy);
+        ctx.stroke();
+
+        if (hitDist < 150) {
+          ctx.fillStyle = '#34d399';
+          ctx.shadowColor = '#10b981';
+          ctx.shadowBlur = 8;
+          ctx.fillRect(hx - 2, hy - 2, 4, 4);
+          ctx.shadowBlur = 0;
+        }
+      }
+
+      for (const obs of obstacles) {
+        ctx.beginPath();
+        ctx.arc(obs.x, obs.y, obs.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(139, 92, 246, 0.25)';
+        ctx.fill();
+        ctx.strokeStyle = '#a78bfa';
+        ctx.shadowColor = '#8b5cf6';
+        ctx.shadowBlur = 14;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.shadowBlur = 0;
+      }
+
+      ctx.beginPath();
+      ctx.arc(target.x, target.y, 10, 0, Math.PI * 2);
+      ctx.strokeStyle = '#10b981';
+      ctx.shadowColor = '#10b981';
+      ctx.shadowBlur = 14;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(target.x, target.y, 3, 0, Math.PI * 2);
+      ctx.fillStyle = '#34d399';
+      ctx.fill();
+      ctx.shadowBlur = 0;
+
+      ctx.save();
+      ctx.translate(robot.x, robot.y);
+      ctx.rotate(robot.angle);
+      ctx.fillStyle = '#22d3ee';
+      ctx.shadowColor = '#06b6d4';
+      ctx.shadowBlur = 18;
+      ctx.beginPath();
+      ctx.arc(0, 0, 13, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.shadowBlur = 0;
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(16, 0);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function loop() {
+      update();
+      draw();
+      requestAnimationFrame(loop);
+    }
+    loop();
+  </script>
 </body>
 </html>

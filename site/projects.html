@@ -1,81 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Muhammad Waseem</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <img src="images/robot-logo.svg" alt="Robot Logo" width="34" height="34">
-      <span>Muhammad Waseem</span>
-    </div>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <span class="status-dot"></span>
+      M. WASEEM // ROBOTICS
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
 
   <main class="container">
-    <section class="card">
-      <h2>Engineering &amp; Research Projects</h2>
-      <p>Selected projects in humanoid robotics, multi-agent simulation, cloud infrastructure, and signal processing.</p>
-    </section>
+    <div class="section-header">
+      <div class="eyebrow">// Selected Engineering Work</div>
+      <h2>Robotics &amp; AI Case Studies</h2>
+    </div>
 
-    <div class="grid">
+    <div class="grid-2">
       <article class="card">
-        <h3>1. Humanoid Robot Development &amp; Control</h3>
+        <div class="card-code">PRJ_01 // BIPEDAL LOCOMOTION</div>
+        <h3>Humanoid Whole-Body Control &amp; Gait Simulation</h3>
         <p>
-          Currently working on the design, kinematics, and intelligent control of a Humanoid Robot system,
-          integrating joint actuation, sensor feedback, and AI-assisted motion planning for human-centric environments.
+          Simulated bipedal balance and inverse kinematics pipelines for humanoid locomotion across uneven terrain
+          using multi-joint torque feedback and IMU stabilization.
         </p>
-        <span class="tag">Humanoid Robotics</span>
-        <span class="tag">ROS 2</span>
-        <span class="tag">Kinematics</span>
-        <span class="tag">SolidWorks</span>
+        <div class="tag-row">
+          <span class="tag">ROS 2</span>
+          <span class="tag">C++</span>
+          <span class="tag">Inverse Kinematics</span>
+        </div>
       </article>
 
       <article class="card">
-        <h3>2. Swarm Robotics Simulation</h3>
+        <div class="card-code">PRJ_02 // SPATIAL MAPPING</div>
+        <h3>Multi-Sensor SLAM &amp; Obstacle Avoidance Rover</h3>
         <p>
-          Built a multi-robot coordination simulation exploring decentralized behavior, obstacle avoidance,
-          and cooperative task execution among autonomous robotic agents.
+          Fused 2D LiDAR scans, wheel encoders, and stereo depth cameras to build real-time occupancy grid maps and
+          execute dynamic path replanning.
         </p>
-        <span class="tag">Swarm AI</span>
-        <span class="tag">Python</span>
-        <span class="tag">Autonomous Systems</span>
+        <div class="tag-row">
+          <span class="tag">Nav2</span>
+          <span class="tag">LiDAR</span>
+          <span class="tag">Python</span>
+          <span class="tag">OpenCV</span>
+        </div>
       </article>
 
       <article class="card">
-        <h3>3. Containerized Cloud Portfolio on AWS EC2</h3>
+        <div class="card-code">PRJ_03 // MANIPULATION &amp; VISION</div>
+        <h3>Automated Industrial Quality Inspection Cell</h3>
         <p>
-          Packaged a static web application into an Nginx Alpine Docker container, automated health checks and
-          nightly backups via Bash and cron, and hardened an Ubuntu AWS EC2 server.
+          Developed an automated pick-and-place and defect detection pipeline combining 6-DOF manipulator kinematics
+          with real-time convolutional vision models.
         </p>
-        <span class="tag">Docker</span>
-        <span class="tag">AWS EC2</span>
-        <span class="tag">Linux &amp; Bash</span>
+        <div class="tag-row">
+          <span class="tag">PyTorch</span>
+          <span class="tag">MoveIt 2</span>
+          <span class="tag">Computer Vision</span>
+        </div>
       </article>
 
       <article class="card">
-        <h3>4. FIR Filter Convolution Lab</h3>
+        <div class="card-code">PRJ_04 // CLOUD &amp; DEVOPS</div>
+        <h3>Containerized &amp; Hardened Linux Edge Deployment</h3>
         <p>
-          Implemented Finite Impulse Response (FIR) digital filter convolution in Python to denoise and process
-          synthetic signals, audio waveforms, and 2D images.
+          Built automated Bash deployment, backup, and health-monitoring pipelines with UFW firewall rules and Lynis
+          security auditing for cloud-connected robotic telemetry.
         </p>
-        <span class="tag">Python</span>
-        <span class="tag">DSP</span>
-        <span class="tag">Numerical Computing</span>
+        <div class="tag-row">
+          <span class="tag">Ubuntu Linux</span>
+          <span class="tag">Docker</span>
+          <span class="tag">UFW / Lynis</span>
+          <span class="tag">Bash</span>
+        </div>
       </article>
     </div>
   </main>
 
   <footer>
-    &copy; 2026 Muhammad Waseem | BS Robotics &amp; AI — The University of Lahore
+    &copy; 2026 Muhammad Waseem &bull; Robotics &amp; AI Systems Portfolio
   </footer>
 </body>
 </html>

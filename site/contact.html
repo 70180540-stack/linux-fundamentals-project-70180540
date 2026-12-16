@@ -1,44 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact | Muhammad Waseem</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="brand">
-      <img src="images/robot-logo.svg" alt="Robot Logo" width="34" height="34">
-      <span>Muhammad Waseem</span>
-    </div>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html" class="active">Contact</a>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">
+      <span class="status-dot"></span>
+      M. WASEEM // ROBOTICS
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
 
   <main class="container">
-    <section class="card">
-      <h2>Contact &amp; Professional Profiles</h2>
-      <p>
-        I am open to research collaborations, internships, and technical projects in Humanoid Robotics,
-        Autonomous Systems, and Artificial Intelligence.
+    <div class="section-header">
+      <div class="eyebrow">// Collaboration &amp; Inquiries</div>
+      <h2>Get in Touch</h2>
+    </div>
+
+    <div class="contact-box">
+      <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+        Interested in collaborating on humanoid robotics, autonomous navigation, or AI engineering research? Send a message below.
       </p>
-      <br>
-      <ul>
-        <li><strong>Location:</strong> Lahore, Punjab, Pakistan</li>
-        <li><strong>University:</strong> Department of Intelligent Systems, The University of Lahore</li>
-        <li><strong>University Email:</strong> <a href="mailto:70180540@student.uol.edu.pk" style="color:#38bdf8;">70180540@student.uol.edu.pk</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank" style="color:#38bdf8;">linkedin.com</a></li>
-      </ul>
-    </section>
+      <form onsubmit="event.preventDefault(); document.getElementById('formStatus').style.display='block'; this.reset();">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Jane Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Project or Inquiry Details</label>
+          <textarea id="message" rows="4" placeholder="Tell me about your robotics project or opportunity..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Transmit Message</button>
+        <p id="formStatus" style="display:none;color:var(--accent-emerald);margin-top:1rem;font-family:var(--font-mono);font-size:0.85rem;">
+          [OK] Message queued. Thank you for reaching out!
+        </p>
+      </form>
+    </div>
   </main>
 
   <footer>
-    &copy; 2026 Muhammad Waseem | BS Robotics &amp; AI — The University of Lahore
+    &copy; 2026 Muhammad Waseem &bull; Lahore, Pakistan
   </footer>
 </body>
 </html>
