@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Muhammad Waseem</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
   <nav class="navbar">
@@ -28,60 +28,106 @@
 
     <div class="grid-2">
       <article class="card">
-        <div class="card-code">PRJ_01 // BIPEDAL LOCOMOTION</div>
-        <h3>Humanoid Whole-Body Control &amp; Gait Simulation</h3>
-        <p>
-          Simulated bipedal balance and inverse kinematics pipelines for humanoid locomotion across uneven terrain
-          using multi-joint torque feedback and IMU stabilization.
-        </p>
-        <div class="tag-row">
-          <span class="tag">ROS 2</span>
-          <span class="tag">C++</span>
-          <span class="tag">Inverse Kinematics</span>
+        <div class="ai-visual">
+          <svg viewBox="0 0 360 160" fill="none" xmlns="http://w3.org">
+            <circle cx="180" cy="80" r="56" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <circle cx="180" cy="80" r="40" stroke="#a855f7" stroke-width="1.5"/>
+            <path d="M155 62 H205 L212 85 L196 112 H164 L148 85 Z" stroke="#34d399" stroke-width="2" fill="rgba(16,185,129,0.1)"/>
+            <rect x="160" y="74" width="14" height="6" rx="2" fill="#22d3ee"/>
+            <rect x="186" y="74" width="14" height="6" rx="2" fill="#22d3ee"/>
+            <line x1="70" y1="50" x2="140" y2="75" stroke="#22d3ee" stroke-opacity="0.7"/>
+            <line x1="70" y1="110" x2="140" y2="88" stroke="#a855f7" stroke-opacity="0.7"/>
+            <line x1="290" y1="50" x2="220" y2="75" stroke="#22d3ee" stroke-opacity="0.7"/>
+            <line x1="290" y1="110" x2="220" y2="88" stroke="#34d399" stroke-opacity="0.7"/>
+            <circle cx="70" cy="50" r="4" fill="#22d3ee"/><circle cx="70" cy="110" r="4" fill="#a855f7"/>
+            <circle cx="290" cy="50" r="4" fill="#22d3ee"/><circle cx="290" cy="110" r="4" fill="#34d399"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-code">PRJ_01 // HUMANOID AI &amp; GAIT</div>
+          <h3>Humanoid Whole-Body Control &amp; Neural Perception</h3>
+          <p>
+            Simulated bipedal balance, inverse kinematics, and stereo vision inference for humanoid locomotion across uneven terrain using multi-joint torque feedback.
+          </p>
+          <div class="tag-row">
+            <span class="tag">ROS 2</span>
+            <span class="tag">C++</span>
+            <span class="tag">Inverse Kinematics</span>
+          </div>
         </div>
       </article>
 
       <article class="card">
-        <div class="card-code">PRJ_02 // SPATIAL MAPPING</div>
-        <h3>Multi-Sensor SLAM &amp; Obstacle Avoidance Rover</h3>
-        <p>
-          Fused 2D LiDAR scans, wheel encoders, and stereo depth cameras to build real-time occupancy grid maps and
-          execute dynamic path replanning.
-        </p>
-        <div class="tag-row">
-          <span class="tag">Nav2</span>
-          <span class="tag">LiDAR</span>
-          <span class="tag">Python</span>
-          <span class="tag">OpenCV</span>
+        <div class="ai-visual">
+          <svg viewBox="0 0 360 160" fill="none" xmlns="http://w3.org">
+            <polygon points="180,32 255,118 105,118" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="5 5" fill="rgba(34,211,238,0.06)"/>
+            <line x1="180" y1="32" x2="180" y2="90" stroke="#34d399" stroke-width="1.4"/>
+            <line x1="105" y1="118" x2="180" y2="90" stroke="#34d399" stroke-width="1.4"/>
+            <line x1="255" y1="118" x2="180" y2="90" stroke="#34d399" stroke-width="1.4"/>
+            <circle cx="180" cy="32" r="11" fill="#090f1d" stroke="#22d3ee" stroke-width="2.5"/>
+            <circle cx="105" cy="118" r="11" fill="#090f1d" stroke="#a855f7" stroke-width="2.5"/>
+            <circle cx="255" cy="118" r="11" fill="#090f1d" stroke="#10b981" stroke-width="2.5"/>
+            <circle cx="180" cy="90" r="8" fill="#22d3ee"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-code">PRJ_02 // MULTI-AGENT SWARM</div>
+          <h3>Swarm Robotics Simulation &amp; SLAM Navigation</h3>
+          <p>
+            Developed a decentralized multi-robot coordination simulation featuring autonomous obstacle avoidance, inter-agent telemetry, and cooperative task execution.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Swarm AI</span>
+            <span class="tag">Python</span>
+            <span class="tag">Autonomous Systems</span>
+          </div>
         </div>
       </article>
 
       <article class="card">
-        <div class="card-code">PRJ_03 // MANIPULATION &amp; VISION</div>
-        <h3>Automated Industrial Quality Inspection Cell</h3>
-        <p>
-          Developed an automated pick-and-place and defect detection pipeline combining 6-DOF manipulator kinematics
-          with real-time convolutional vision models.
-        </p>
-        <div class="tag-row">
-          <span class="tag">PyTorch</span>
-          <span class="tag">MoveIt 2</span>
-          <span class="tag">Computer Vision</span>
+        <div class="ai-visual">
+          <svg viewBox="0 0 360 160" fill="none" xmlns="http://w3.org">
+            <rect x="115" y="30" width="130" height="100" rx="8" stroke="#a855f7" stroke-width="1.5" fill="rgba(168,85,247,0.08)"/>
+            <path d="M130 50 V38 H145 M215 38 H230 V50 M130 110 V122 H145 M215 122 H230 V110" stroke="#22d3ee" stroke-width="2.5"/>
+            <circle cx="180" cy="80" r="24" stroke="#34d399" stroke-width="2"/>
+            <line x1="100" y1="80" x2="260" y2="80" stroke="#22d3ee" stroke-dasharray="4 3"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-code">PRJ_03 // COMPUTER VISION</div>
+          <h3>Automated AI Quality Inspection Cell</h3>
+          <p>
+            Engineered an automated pick-and-place and visual anomaly detection pipeline combining 6-DOF manipulator kinematics with convolutional neural networks.
+          </p>
+          <div class="tag-row">
+            <span class="tag">PyTorch</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">MoveIt 2</span>
+          </div>
         </div>
       </article>
 
       <article class="card">
-        <div class="card-code">PRJ_04 // CLOUD &amp; DEVOPS</div>
-        <h3>Containerized &amp; Hardened Linux Edge Deployment</h3>
-        <p>
-          Built automated Bash deployment, backup, and health-monitoring pipelines with UFW firewall rules and Lynis
-          security auditing for cloud-connected robotic telemetry.
-        </p>
-        <div class="tag-row">
-          <span class="tag">Ubuntu Linux</span>
-          <span class="tag">Docker</span>
-          <span class="tag">UFW / Lynis</span>
-          <span class="tag">Bash</span>
+        <div class="ai-visual">
+          <svg viewBox="0 0 360 160" fill="none" xmlns="http://w3.org">
+            <rect x="85" y="45" width="75" height="70" rx="8" stroke="#22d3ee" stroke-width="2" fill="rgba(34,211,238,0.1)"/>
+            <rect x="200" y="45" width="75" height="70" rx="8" stroke="#10b981" stroke-width="2" fill="rgba(16,185,129,0.1)"/>
+            <path d="M160 72 H200 M200 88 H160" stroke="#a855f7" stroke-width="2"/>
+            <circle cx="122" cy="80" r="10" stroke="#22d3ee" stroke-width="2"/>
+            <circle cx="237" cy="80" r="10" stroke="#10b981" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <div class="card-code">PRJ_04 // DOCKER AWS PIPELINE</div>
+          <h3>Hardened Linux &amp; Docker Cloud Deployment</h3>
+          <p>
+            Built automated Bash deployment, backup, and health-monitoring pipelines with UFW firewall rules and Lynis security auditing for cloud robotics telemetry.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Ubuntu Linux</span>
+            <span class="tag">Docker</span>
+            <span class="tag">UFW / Lynis</span>
+          </div>
         </div>
       </article>
     </div>

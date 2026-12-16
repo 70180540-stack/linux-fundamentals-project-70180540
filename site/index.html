@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Muhammad Waseem | Robotics & AI Engineer</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
   <nav class="navbar">
@@ -24,7 +24,7 @@
     <section class="hero">
       <div class="avatar-ring">
         <div class="avatar-inner">
-          <img src="images/profile.jpeg" alt="Muhammad Waseem" onerror="this.style.display='none'; this.parentElement.textContent='MW';" />
+          <img src="images/profile.jpg" alt="Muhammad Waseem" onerror="this.style.display='none'; this.parentElement.textContent='MW';" />
         </div>
       </div>
       <h1>MUHAMMAD WASEEM</h1>
@@ -51,13 +51,13 @@
         </div>
         <div class="telemetry-badges">
           <span class="t-badge" id="poseReadout">POSE: (0, 0)</span>
-          <span class="t-badge" id="lidarReadout">RAYS: 36 ACTIVE</span>
+          <span class="t-badge">RAYS: 36 ACTIVE</span>
           <button class="btn btn-outline" id="resetSimBtn" style="padding:0.35rem 0.85rem;font-size:0.8rem;">
             Reset Obstacles
           </button>
         </div>
       </div>
-      <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:0.85rem;">
+      <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:0.85rem;">
         Click anywhere inside the arena below to set a navigation waypoint. The autonomous rover computes obstacle-avoiding trajectories using real-time 360° LiDAR raycasting.
       </p>
       <canvas id="simCanvas"></canvas>
@@ -70,41 +70,47 @@
       </div>
       <div class="grid-3">
         <article class="card">
-          <div class="card-code">SYS_01 // KINEMATICS</div>
-          <h3>Intelligent Machine Architectures</h3>
-          <p>
-            Designing full-stack robotic control loops that fuse embedded microcontrollers with high-level neural inference.
-          </p>
-          <div class="tag-row">
-            <span class="tag">ROS 2</span>
-            <span class="tag">C++</span>
-            <span class="tag">Kinematics</span>
+          <div class="card-body">
+            <div class="card-code">SYS_01 // KINEMATICS</div>
+            <h3>Intelligent Machine Architectures</h3>
+            <p>
+              Designing full-stack robotic control loops that fuse embedded microcontrollers with high-level neural inference.
+            </p>
+            <div class="tag-row">
+              <span class="tag">ROS 2</span>
+              <span class="tag">C++</span>
+              <span class="tag">Kinematics</span>
+            </div>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-code">SYS_02 // PERCEPTION</div>
-          <h3>Multi-Modal Robotic Sensing</h3>
-          <p>
-            Integrating RGB-D vision, IMU odometry, LiDAR distance mapping, and environmental telemetry for spatial awareness.
-          </p>
-          <div class="tag-row">
-            <span class="tag">OpenCV</span>
-            <span class="tag">SLAM</span>
-            <span class="tag">Sensor Fusion</span>
+          <div class="card-body">
+            <div class="card-code">SYS_02 // PERCEPTION</div>
+            <h3>Multi-Modal Robotic Sensing</h3>
+            <p>
+              Integrating RGB-D vision, IMU odometry, LiDAR distance mapping, and environmental telemetry for spatial awareness.
+            </p>
+            <div class="tag-row">
+              <span class="tag">OpenCV</span>
+              <span class="tag">SLAM</span>
+              <span class="tag">Sensor Fusion</span>
+            </div>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-code">SYS_03 // AUTONOMY</div>
-          <h3>Sense–Plan–Act Pipelines</h3>
-          <p>
-            Real-time perception, deterministic state estimation, and closed-loop actuator execution in dynamic environments.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Python</span>
-            <span class="tag">PyTorch</span>
-            <span class="tag">Control Theory</span>
+          <div class="card-body">
+            <div class="card-code">SYS_03 // AUTONOMY</div>
+            <h3>Sense–Plan–Act Pipelines</h3>
+            <p>
+              Real-time perception, deterministic state estimation, and closed-loop actuator execution in dynamic environments.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Control Theory</span>
+            </div>
           </div>
         </article>
       </div>
@@ -127,8 +133,8 @@
     window.addEventListener('resize', resizeCanvas);
     resizeCanvas();
 
-    let robot = { x: 140, y: 175, angle: 0, speed: 2.3 };
-    let target = { x: canvas.width - 160, y: 175 };
+    let robot = { x: 140, y: 170, angle: 0, speed: 2.3 };
+    let target = { x: canvas.width - 160, y: 170 };
     let obstacles = [];
 
     function spawnObstacles() {
@@ -192,7 +198,7 @@
     function draw() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-      ctx.strokeStyle = 'rgba(6, 182, 212, 0.08)';
+      ctx.strokeStyle = 'rgba(34, 211, 238, 0.08)';
       ctx.lineWidth = 1;
       for (let x = 0; x < canvas.width; x += 40) {
         ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, canvas.height); ctx.stroke();
@@ -208,7 +214,7 @@
         const hx = robot.x + Math.cos(rayAngle) * hitDist;
         const hy = robot.y + Math.sin(rayAngle) * hitDist;
 
-        ctx.strokeStyle = hitDist < 150 ? 'rgba(16, 185, 129, 0.55)' : 'rgba(6, 182, 212, 0.16)';
+        ctx.strokeStyle = hitDist < 150 ? 'rgba(16, 185, 129, 0.55)' : 'rgba(34, 211, 238, 0.16)';
         ctx.beginPath();
         ctx.moveTo(robot.x, robot.y);
         ctx.lineTo(hx, hy);
@@ -216,49 +222,37 @@
 
         if (hitDist < 150) {
           ctx.fillStyle = '#34d399';
-          ctx.shadowColor = '#10b981';
-          ctx.shadowBlur = 8;
           ctx.fillRect(hx - 2, hy - 2, 4, 4);
-          ctx.shadowBlur = 0;
         }
       }
 
       for (const obs of obstacles) {
         ctx.beginPath();
         ctx.arc(obs.x, obs.y, obs.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(139, 92, 246, 0.25)';
+        ctx.fillStyle = 'rgba(168, 85, 247, 0.25)';
         ctx.fill();
-        ctx.strokeStyle = '#a78bfa';
-        ctx.shadowColor = '#8b5cf6';
-        ctx.shadowBlur = 14;
+        ctx.strokeStyle = '#c084fc';
         ctx.lineWidth = 2;
         ctx.stroke();
-        ctx.shadowBlur = 0;
       }
 
       ctx.beginPath();
       ctx.arc(target.x, target.y, 10, 0, Math.PI * 2);
       ctx.strokeStyle = '#10b981';
-      ctx.shadowColor = '#10b981';
-      ctx.shadowBlur = 14;
       ctx.lineWidth = 2;
       ctx.stroke();
       ctx.beginPath();
       ctx.arc(target.x, target.y, 3, 0, Math.PI * 2);
       ctx.fillStyle = '#34d399';
       ctx.fill();
-      ctx.shadowBlur = 0;
 
       ctx.save();
       ctx.translate(robot.x, robot.y);
       ctx.rotate(robot.angle);
       ctx.fillStyle = '#22d3ee';
-      ctx.shadowColor = '#06b6d4';
-      ctx.shadowBlur = 18;
       ctx.beginPath();
       ctx.arc(0, 0, 13, 0, Math.PI * 2);
       ctx.fill();
-      ctx.shadowBlur = 0;
       ctx.strokeStyle = '#ffffff';
       ctx.lineWidth = 2;
       ctx.beginPath();
