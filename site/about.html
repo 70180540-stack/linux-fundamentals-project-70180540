@@ -3,63 +3,619 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | Muhammad Waseem</title>
-  <link rel="stylesheet" href="style.css?v=2" />
+  <meta name="description" content="Muhammad Waseem - Robotics & Artificial Intelligence Undergraduate specializing in Humanoid Robotics, Autonomous Systems, Computer Vision, and Machine Learning." />
+  <title>Muhammad Waseem | Robotics &amp; Artificial Intelligence</title>
+  <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
-  <nav class="navbar">
-    <a href="index.html" class="brand">
-      <span class="status-dot"></span>
-      M. WASEEM // ROBOTICS
-    </a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">About</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
 
-  <main class="container">
-    <div class="section-header">
-      <div class="eyebrow">// Engineering Background</div>
-      <h2>About Muhammad Waseem</h2>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <div class="brand-badge">MW</div>
+        <div class="brand-meta">
+          <span class="brand-name">Muhammad Waseem</span>
+          <span class="brand-sub">Robotics &amp; AI</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#track">Education &amp; Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </div>
+  </header>
 
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-code">EDU_01 // UNIVERSITY OF LAHORE</div>
-        <h3>Academic &amp; Technical Focus</h3>
-        <p>
-          Pursuing a BS in Robotics &amp; Artificial Intelligence at The University of Lahore. My work centers on
-          integrating mechanical actuation, embedded Linux systems, and neural perception into reliable autonomous machines.
+  <section id="home" class="hero-section">
+    <div class="hero-grid">
+      <div>
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          HELLO, I'M
+        </div>
+        <h1 class="hero-title">MUHAMMAD WASEEM</h1>
+        <div class="hero-subtitle">Robotics &amp; Artificial Intelligence Undergraduate</div>
+        <p class="hero-lead">
+          Building intelligent robotic systems through artificial intelligence, autonomous navigation, computer vision, and humanoid robotics.
         </p>
-        <div class="tag-row">
-          <span class="tag">University of Lahore</span>
-          <span class="tag">BS Robotics &amp; AI</span>
-          <span class="tag">Embedded Linux</span>
+        <p class="hero-sublead">
+          Focused on developing autonomous and human-centric robotic architectures that bridge mechanical kinematics, real-time perception, and deep learning.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
         </div>
       </div>
 
-      <div class="card">
-        <div class="card-code">STACK_02 // INFRASTRUCTURE &amp; SIM</div>
-        <h3>Platforms &amp; Technical Stack</h3>
-        <p>
-          Experienced across wheeled mobile rovers, articulated industrial manipulators, and bipedal humanoid prototypes.
-          Skilled in ROS 2, Gazebo/Isaac simulation, Dockerized deployment, and Linux server hardening.
-        </p>
-        <div class="tag-row">
-          <span class="tag">ROS 2 Humble</span>
-          <span class="tag">Gazebo</span>
-          <span class="tag">Docker</span>
-          <span class="tag">Bash / Linux</span>
+      <div class="portrait-column">
+        <div class="portrait-frame">
+          <div class="portrait-viewport">
+            <img src="images/profile.jpg" alt="Muhammad Waseem Robotics and Artificial Intelligence Undergraduate" onerror="this.style.display='none'; this.parentElement.textContent='MW';" />
+          </div>
+        </div>
+        <div class="domain-chips">
+          <span class="domain-chip">Robotics</span>
+          <span class="domain-chip">Artificial Intelligence</span>
+          <span class="domain-chip">Humanoid Systems</span>
+          <span class="domain-chip">Autonomous AI</span>
         </div>
       </div>
     </div>
-  </main>
+  </section>
+
+  <section id="about" class="section section-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">01 // Profile</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-bento">
+        <div class="about-narrative">
+          <p>
+            I am a Robotics and Artificial Intelligence undergraduate at The University of Lahore, studying in the Department of Intelligent Systems, Mechatronics, Robotics, and Automation Engineering.
+          </p>
+          <p>
+            My academic and technical interests include humanoid robotics, autonomous vehicles, computer vision, deep learning, robotics software, and AI-powered automation.
+          </p>
+          <p>
+            I am passionate about designing intelligent robotic systems that combine mechanical engineering, software development, artificial intelligence, and real-world autonomous applications.
+          </p>
+        </div>
+        <div class="about-stats-grid">
+          <div class="stat-tile">
+            <div class="stat-kicker">Institution</div>
+            <div class="stat-value">The University of Lahore</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-kicker">Academic Department</div>
+            <div class="stat-value">Intelligent Systems, Mechatronics &amp; Robotics</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-kicker">Specialization</div>
+            <div class="stat-value">Humanoid Robotics &amp; Autonomous AI</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-kicker">Base Location</div>
+            <div class="stat-value">Lahore, Pakistan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="track" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">02 // Background</span>
+        <h2 class="section-title">Education &amp; Experience</h2>
+      </div>
+      <div class="dual-track">
+        <div>
+          <h3 class="track-heading">Education</h3>
+          <div class="track-line">
+            <article class="track-card">
+              <div class="track-meta">
+                <span class="track-date">February 2025 - December 2028</span>
+              </div>
+              <h4 class="track-title">BS Robotics and Artificial Intelligence</h4>
+              <div class="track-org">The University of Lahore</div>
+              <p class="track-desc">Core Coursework:</p>
+              <div class="pill-list">
+                <span class="tech-badge">Linux Fundamentals</span>
+                <span class="tech-badge">Object-Oriented Design</span>
+                <span class="tech-badge">Numerical Computing with Python</span>
+                <span class="tech-badge">Mechanisms &amp; Kinematics</span>
+                <span class="tech-badge">Signals &amp; Systems</span>
+                <span class="tech-badge">Digital Signal Processing</span>
+                <span class="tech-badge">Electronics</span>
+              </div>
+            </article>
+
+            <article class="track-card">
+              <div class="track-meta">
+                <span class="track-date">2022 - 2024</span>
+              </div>
+              <h4 class="track-title">FSC Pre-Medical</h4>
+              <div class="track-org">Asif Saleem Higher Secondary School, DG Khan</div>
+              <p class="track-desc">
+                Higher secondary foundation in physics, chemistry, and biological sciences prior to specializing in robotics and intelligent systems.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="track-heading">Experience &amp; Fellowships</h3>
+          <div class="track-line">
+            <article class="track-card">
+              <div class="track-meta">
+                <span class="track-date">October 2026 - Present</span>
+              </div>
+              <h4 class="track-title">Intern</h4>
+              <div class="track-org">Decodelabs</div>
+              <p class="track-desc">
+                Applying AI, software engineering, and automation workflows to real-world systems.
+              </p>
+            </article>
+
+            <article class="track-card">
+              <div class="track-meta">
+                <span class="track-date">October 2026 - Present</span>
+              </div>
+              <h4 class="track-title">Aspire Leaders Fellow</h4>
+              <div class="track-org">Aspire Institute</div>
+              <p class="track-desc">
+                Selected for global leadership and emerging technology training.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section section-surface">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">03 // Stack</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-matrix">
+        <div class="skill-panel">
+          <div class="skill-panel-head">Programming <span>01</span></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C/C++</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">Robotics &amp; Engineering <span>02</span></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Robotics Fundamentals</span>
+            <span class="skill-tag">Mechanisms &amp; Kinematics</span>
+            <span class="skill-tag">Autonomous Systems</span>
+            <span class="skill-tag">Humanoid Robotics</span>
+          </div>
+        </div>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">Artificial Intelligence <span>03</span></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">Computer Vision</span>
+            <span class="skill-tag">AI-Based Automation</span>
+          </div>
+        </div>
+
+        <div class="skill-panel">
+          <div class="skill-panel-head">Tools &amp; Technologies <span>04</span></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Git &amp; GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Multi-Agent Simulation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">04 // Engineering</span>
+        <h2 class="section-title">Featured Robotics &amp; AI Work</h2>
+      </div>
+
+      <article class="spotlight-card">
+        <div class="spotlight-visual">
+          <svg viewBox="0 0 340 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="170" cy="120" r="95" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 4"/>
+            <circle cx="170" cy="120" r="68" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
+            <rect x="148" y="36" width="44" height="32" rx="8" fill="#11192C" stroke="#38BDF8" stroke-width="2"/>
+            <rect x="156" y="48" width="10" height="5" rx="2" fill="#38BDF8"/>
+            <rect x="174" y="48" width="10" height="5" rx="2" fill="#38BDF8"/>
+            <line x1="170" y1="68" x2="170" y2="80" stroke="#7DD3FC" stroke-width="2.5"/>
+            <path d="M135 80 H205 L196 144 H144 Z" fill="#11192C" stroke="#38BDF8" stroke-width="2"/>
+            <circle cx="170" cy="108" r="10" stroke="#818CF8" stroke-width="2"/>
+            <line x1="135" y1="86" x2="102" y2="122" stroke="#7DD3FC" stroke-width="2.5"/>
+            <circle cx="102" cy="122" r="5" fill="#818CF8"/>
+            <line x1="102" y1="122" x2="92" y2="162" stroke="#7DD3FC" stroke-width="2"/>
+            <line x1="205" y1="86" x2="238" y2="122" stroke="#7DD3FC" stroke-width="2.5"/>
+            <circle cx="238" cy="122" r="5" fill="#818CF8"/>
+            <line x1="238" y1="122" x2="248" y2="162" stroke="#7DD3FC" stroke-width="2"/>
+            <line x1="154" y1="144" x2="146" y2="186" stroke="#38BDF8" stroke-width="2.5"/>
+            <circle cx="146" cy="186" r="5" fill="#818CF8"/>
+            <line x1="146" y1="186" x2="142" y2="220" stroke="#38BDF8" stroke-width="2.5"/>
+            <line x1="186" y1="144" x2="194" y2="186" stroke="#38BDF8" stroke-width="2.5"/>
+            <circle cx="194" cy="186" r="5" fill="#818CF8"/>
+            <line x1="194" y1="186" x2="198" y2="220" stroke="#38BDF8" stroke-width="2.5"/>
+          </svg>
+        </div>
+
+        <div class="spotlight-body">
+          <span class="spotlight-kicker">Featured Architecture // Humanoid Robotics</span>
+          <h3>Humanoid Robot Development &amp; Control</h3>
+          <p>
+            Designing and programming a humanoid robot architecture integrating kinematics, feedback control, and AI-driven motion planning for human-centric environments.
+          </p>
+          <div class="spec-grid">
+            <div class="spec-item">Forward &amp; Inverse Kinematics</div>
+            <div class="spec-item">Closed-Loop Feedback Control</div>
+            <div class="spec-item">AI-Driven Motion Planning</div>
+            <div class="spec-item">Human-Centric Actuation</div>
+          </div>
+          <div class="tech-row">
+            <span class="tech-badge">Humanoid Robotics</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">C / C++</span>
+            <span class="tech-badge">Kinematics</span>
+            <span class="tech-badge">Autonomous Systems</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="navigation">Autonomous Navigation</button>
+        <button class="filter-btn" data-filter="vision">Computer Vision</button>
+        <button class="filter-btn" data-filter="software">Robotics Software</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="navigation">
+          <div class="project-art">
+            <svg viewBox="0 0 320 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="160,22 235,112 85,112" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="5 4" fill="rgba(56,189,248,0.06)"/>
+              <line x1="160" y1="22" x2="160" y2="82" stroke="#7DD3FC" stroke-width="1.4"/>
+              <line x1="85" y1="112" x2="160" y2="82" stroke="#7DD3FC" stroke-width="1.4"/>
+              <line x1="235" y1="112" x2="160" y2="82" stroke="#7DD3FC" stroke-width="1.4"/>
+              <circle cx="160" cy="22" r="10" fill="#11192C" stroke="#38BDF8" stroke-width="2"/>
+              <circle cx="85" cy="112" r="10" fill="#11192C" stroke="#818CF8" stroke-width="2"/>
+              <circle cx="235" cy="112" r="10" fill="#11192C" stroke="#38BDF8" stroke-width="2"/>
+              <circle cx="160" cy="82" r="7" fill="#818CF8"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-tag-cat">Robotics Simulation // Autonomous Navigation</div>
+            <h3 class="project-name">Multi-Agent Autonomous Navigation Simulation</h3>
+            <p class="project-summary">
+              Engineered a multi-agent simulation environment modeling decentralized obstacle avoidance, waypoint planning, and coordinated pathfinding across dynamic environments.
+            </p>
+            <div class="tech-row">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Autonomous Navigation</span>
+              <span class="tech-badge">Multi-Agent Simulation</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="vision">
+          <div class="project-art">
+            <svg viewBox="0 0 320 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="95" y="22" width="130" height="96" rx="8" stroke="#818CF8" stroke-width="1.5" fill="rgba(129,140,248,0.08)"/>
+              <path d="M110 42 V30 H126 M194 30 H210 V42 M110 98 V110 H126 M194 110 H210 V98" stroke="#38BDF8" stroke-width="2.2"/>
+              <circle cx="160" cy="70" r="22" stroke="#7DD3FC" stroke-width="1.8"/>
+              <line x1="75" y1="70" x2="245" y2="70" stroke="#38BDF8" stroke-dasharray="4 3"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-tag-cat">Computer Vision // Deep Learning</div>
+            <h3 class="project-name">Real-Time Object Perception &amp; Tracking Pipeline</h3>
+            <p class="project-summary">
+              Built a computer vision inference workflow for spatial object detection, frame telemetry extraction, and visual tracking tailored for mobile robotic platforms.
+            </p>
+            <div class="tech-row">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Computer Vision</span>
+              <span class="tech-badge">Deep Learning</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="project-art">
+            <svg viewBox="0 0 320 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="70" y="36" width="72" height="68" rx="8" stroke="#38BDF8" stroke-width="1.8" fill="rgba(56,189,248,0.08)"/>
+              <rect x="178" y="36" width="72" height="68" rx="8" stroke="#818CF8" stroke-width="1.8" fill="rgba(129,140,248,0.08)"/>
+              <path d="M142 62 H178 M178 78 H142" stroke="#7DD3FC" stroke-width="2"/>
+              <circle cx="106" cy="70" r="9" stroke="#38BDF8" stroke-width="2"/>
+              <circle cx="214" cy="70" r="9" stroke="#818CF8" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div class="project-tag-cat">Robotics Software // Linux Automation</div>
+            <h3 class="project-name">Containerized Linux Cloud Deployment &amp; Telemetry</h3>
+            <p class="project-summary">
+              Automated Dockerized web and telemetry infrastructure on Ubuntu Linux with Bash health checks, scheduled backups, and firewall hardening.
+            </p>
+            <div class="tech-row">
+              <span class="tech-badge">Linux</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">Git &amp; GitHub</span>
+              <span class="tech-badge">AI-Based Automation</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="sim-panel">
+        <div class="sim-header">
+          <div>
+            <span class="eyebrow" style="margin-bottom:0.2rem;">Interactive Simulation</span>
+            <h3>2D LiDAR Raycasting &amp; Autonomous Waypoint Planner</h3>
+          </div>
+          <div class="sim-actions">
+            <span class="telemetry-pill" id="poseReadout">POSE: (0, 0)</span>
+            <button class="btn btn-secondary" id="resetSimBtn" type="button" style="padding:0.42rem 0.95rem;font-size:0.82rem;">Reset Arena</button>
+          </div>
+        </div>
+        <p class="project-summary" style="margin-bottom:0.5rem;">
+          Click anywhere inside the arena below to set a target waypoint. The autonomous agent uses 360&deg; raycast sensing to navigate around obstacles.
+        </p>
+        <canvas id="lidarCanvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-surface">
+    <div class="container">
+      <div class="connect-banner">
+        <div class="connect-copy">
+          <span class="eyebrow">05 // Contact</span>
+          <h2>Let's Connect</h2>
+          <p>
+            I'm always interested in connecting with people working in robotics, artificial intelligence, autonomous systems, and emerging technologies.
+          </p>
+        </div>
+
+        <div class="connect-links">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="connect-item">
+            <div>
+              <span class="connect-item-label">GitHub</span>
+              <span class="connect-item-val">github.com</span>
+            </div>
+            <span class="connect-arrow">&#8599;</span>
+          </a>
+
+          <div class="connect-item">
+            <div>
+              <span class="connect-item-label">Academic Affiliation</span>
+              <span class="connect-item-val">The University of Lahore &mdash; Robotics &amp; AI</span>
+            </div>
+            <span class="connect-arrow">&#9679;</span>
+          </div>
+
+          <div class="connect-item">
+            <div>
+              <span class="connect-item-label">Fellowships &amp; Internships</span>
+              <span class="connect-item-val">Decodelabs &bull; Aspire Institute</span>
+            </div>
+            <span class="connect-arrow">&#9679;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <footer>
-    &copy; 2026 Muhammad Waseem &bull; Robotics &amp; AI Systems Portfolio
+    <div class="footer-title">Muhammad Waseem</div>
+    <div class="footer-role">Robotics &amp; Artificial Intelligence</div>
+    <div class="footer-copy">&copy; 2026 Muhammad Waseem. All rights reserved.</div>
   </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    const navItems = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = 'home';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 150) {
+          current = sec.getAttribute('id');
+        }
+      });
+      navItems.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    });
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        projectCards.forEach(card => {
+          card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    const canvas = document.getElementById('lidarCanvas');
+    const ctx = canvas.getContext('2d');
+    const poseReadout = document.getElementById('poseReadout');
+
+    function resizeCanvas() {
+      canvas.width = canvas.clientWidth;
+      canvas.height = canvas.clientHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    let robot = { x: 130, y: 150, angle: 0, speed: 2.2 };
+    let target = { x: canvas.width - 150, y: 150 };
+    let obstacles = [];
+
+    function spawnObstacles() {
+      obstacles = [
+        { x: canvas.width * 0.36, y: canvas.height * 0.34, r: 26 },
+        { x: canvas.width * 0.56, y: canvas.height * 0.68, r: 30 },
+        { x: canvas.width * 0.72, y: canvas.height * 0.36, r: 24 }
+      ];
+    }
+    spawnObstacles();
+
+    document.getElementById('resetSimBtn').addEventListener('click', () => {
+      robot.x = 120;
+      robot.y = canvas.height / 2;
+      spawnObstacles();
+    });
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      target.x = e.clientX - rect.left;
+      target.y = e.clientY - rect.top;
+    });
+
+    function castRay(x, y, angle, maxDist) {
+      for (let d = 0; d < maxDist; d += 4) {
+        const rx = x + Math.cos(angle) * d;
+        const ry = y + Math.sin(angle) * d;
+        if (rx <= 0 || rx >= canvas.width || ry <= 0 || ry >= canvas.height) return d;
+        for (const obs of obstacles) {
+          if (Math.hypot(rx - obs.x, ry - obs.y) <= obs.r) return d;
+        }
+      }
+      return maxDist;
+    }
+
+    function update() {
+      const dx = target.x - robot.x;
+      const dy = target.y - robot.y;
+      const dist = Math.hypot(dx, dy);
+      let desired = Math.atan2(dy, dx);
+
+      for (const obs of obstacles) {
+        const odx = robot.x - obs.x;
+        const ody = robot.y - obs.y;
+        const odist = Math.hypot(odx, ody);
+        if (odist < obs.r + 52) {
+          const repel = Math.atan2(ody, odx);
+          desired += Math.sin(repel - desired) * 0.85;
+        }
+      }
+
+      if (dist > 8) {
+        robot.angle = desired;
+        robot.x += Math.cos(robot.angle) * robot.speed;
+        robot.y += Math.sin(robot.angle) * robot.speed;
+      }
+
+      poseReadout.textContent = `POSE: (${robot.x.toFixed(0)}, ${robot.y.toFixed(0)}) | DIST: ${dist.toFixed(0)}px`;
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
+      ctx.lineWidth = 1;
+      for (let x = 0; x < canvas.width; x += 40) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, canvas.height);
+        ctx.stroke();
+      }
+      for (let y = 0; y < canvas.height; y += 40) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(canvas.width, y);
+        ctx.stroke();
+      }
+
+      const rays = 36;
+      for (let i = 0; i < rays; i++) {
+        const a = robot.angle + (i * Math.PI * 2) / rays;
+        const d = castRay(robot.x, robot.y, a, 145);
+        const hx = robot.x + Math.cos(a) * d;
+        const hy = robot.y + Math.sin(a) * d;
+
+        ctx.strokeStyle = d < 140 ? 'rgba(129, 140, 248, 0.55)' : 'rgba(56, 189, 248, 0.16)';
+        ctx.beginPath();
+        ctx.moveTo(robot.x, robot.y);
+        ctx.lineTo(hx, hy);
+        ctx.stroke();
+
+        if (d < 140) {
+          ctx.fillStyle = '#818CF8';
+          ctx.fillRect(hx - 2, hy - 2, 4, 4);
+        }
+      }
+
+      for (const obs of obstacles) {
+        ctx.beginPath();
+        ctx.arc(obs.x, obs.y, obs.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(129, 140, 248, 0.18)';
+        ctx.fill();
+        ctx.strokeStyle = '#818CF8';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.arc(target.x, target.y, 9, 0, Math.PI * 2);
+      ctx.strokeStyle = '#38BDF8';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.save();
+      ctx.translate(robot.x, robot.y);
+      ctx.rotate(robot.angle);
+      ctx.fillStyle = '#38BDF8';
+      ctx.beginPath();
+      ctx.arc(0, 0, 12, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#F8FAFC';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(15, 0);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function animate() {
+      update();
+      draw();
+      requestAnimationFrame(animate);
+    }
+    animate();
+  </script>
 </body>
 </html>
